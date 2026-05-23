@@ -31,7 +31,7 @@ The application uses a pretrained ResNet18 deep learning model to identify objec
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_LINK
+git clone https://github.com/ganeshrajan15/AI-Image-Classifier.git
 ```
 
 Install dependencies:
